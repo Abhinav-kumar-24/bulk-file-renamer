@@ -1,4 +1,4 @@
-echo '# Batch Image Renamer
+# Batch Image Renamer
 
 A simple Python script to rename files inside an `images` folder interactively.
 
@@ -7,15 +7,15 @@ A simple Python script to rename files inside an `images` folder interactively.
 - Lists all files inside the `images` folder
 - Lets you rename files one by one
 - Skip files by pressing Enter
-- Automatically keeps the original file extension if you dont provide one
+- Automatically keeps the original file extension if no extension is provided
 
 ## Requirements
 
 - Python 3.x
 
-## Folder Structure
+## Project Structure
 
 ```bash
-project/
+bulk-file-renamer/
 ├── main.py
-└── images/
+└── README.md
